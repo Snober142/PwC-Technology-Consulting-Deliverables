@@ -3,19 +3,45 @@ This repository contains project artifacts developed during the PwC US Technolog
 
 
 **Deliverables**
+
+
 Client Discovery Workshop Interview Guide
+
+
 User Stories
+
+
 MVP Roadmap
+
+
 Executive Summary Slide
 
 
 **Skills Demonstrated**
+
+
 Technology Consulting
+
+
 Business Analysis
+
+
 Requirements Gathering
+
+
 Stakeholder Management
+
+
 Agile Methodologies
+
+
 User Story Development
+
+
 Product Roadmapping
+
+
 Executive Communication
+
+
 Problem Solving
